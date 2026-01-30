@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: inspiring-carson-b0287a670c-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: inspiring-carson-b0287a670c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
